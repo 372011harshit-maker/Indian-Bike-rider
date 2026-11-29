@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Indian Bike Sound Simulator</string>
+    <string name="title_activity_main">Indian Bike Sound Simulator</string>
+    <string name="package_name">com.indianbikesim.app</string>
+    <string name="custom_url_scheme">com.indianbikesim.app</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "name": "Indian Bike Sound Simulator",
+  "description": "Realistic 3D sports bike sound simulator with engine ignition, throttle revving, braking physics, and iconic Indian-favorite motorcycles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
