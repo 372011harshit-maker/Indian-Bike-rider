@@ -25,7 +25,7 @@ jobs:
 
       - name: Install dependencies and sync Capacitor Android
         run: |
-          npm ci
+          npm insall
           npm run build
           npx cap telemetry off
           npx cap sync android
